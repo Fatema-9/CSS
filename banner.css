@@ -1,0 +1,21 @@
+.card{
+  
+   width: 300px;
+   border: 2px solid grey;
+   border-radius: 10px;
+   padding:10px;
+   box-shadow: 20px 10px 5px gray;
+}
+.card img{
+    width: 100%;
+    border-radius:2px ;
+}
+
+.card button{
+ 
+background-color: rgb(169, 199, 189);
+border:5px;
+border-radius:5px;
+font-size: 1em;
+
+}
