@@ -1,0 +1,190 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    padding: 0 40px 40px 40px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.title {
+    font-size: 22px;
+    font-weight: bold;
+}
+.menu a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+.menu a.active {
+    color: #C1CDFF;
+}
+.user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.user-name {
+    font-size: 14px;
+}
+.user-role {
+    font-size: 13px;
+    color: gray;
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #536FFE;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.avatar.big {
+    width: 65px;
+    height: 65px;
+    font-size: 20px;
+}
+
+/* Main grey area */
+.main {
+    background-color: #EBEBEB;
+    padding: 20px;
+}
+.main h2 {
+    margin: 0;
+}
+.welcome {
+    font-size: 13px;
+    color: #444;
+    margin: 5px 0 20px 0;
+}
+.box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Top row */
+.top-row {
+    display: flex;
+    gap: 20px;
+}
+.profile {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.profile-name h3 {
+    margin: 0 0 8px 0;
+}
+.profile-name p {
+    margin: 0;
+    font-size: 13px;
+    color: #444;
+}
+.profile-stats {
+    flex: 1;
+}
+.label {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 6px;
+}
+.small {
+    font-size: 12px;
+    margin: 6px 0 14px 0;
+}
+
+/* Progress bars */
+.bar {
+    width: 100%;
+    height: 6px;
+    background-color: #E3E3E3;
+    border-radius: 3px;
+}
+.fill {
+    height: 6px;
+    border-radius: 3px;
+}
+.fill.blue   { background-color: #536FFE; }
+.fill.red    { background-color: #F93536; }
+.fill.design { background-color: #C1CDFF; }
+.fill.plan   { background-color: #9EFE1E; }
+.fill.dev    { background-color: #FEBD57; }
+
+/* Stat boxes */
+.stack {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.stat {
+    flex: 1;
+}
+.stat p, .revenue p {
+    margin: 0;
+    font-size: 13px;
+    color: #444;
+}
+.stat h1, .revenue h1 {
+    margin: 10px 0 0 0;
+}
+.revenue {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+}
+.last-week {
+    margin-top: auto !important;
+}
+
+/* Projects */
+.recent {
+    margin: 25px 0 15px 0;
+}
+.projects {
+    display: flex;
+    gap: 20px;
+}
+.project {
+    flex: 1;
+}
+.project h3 {
+    margin: 0 0 10px 0;
+}
+.project p {
+    font-size: 13px;
+    color: #444;
+    margin: 15px 0;
+}
+.tag {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.tag.design { background-color: #C1CDFF; color: #536FFE; }
+.tag.plan   { background-color: #9EFE1E; }
+.tag.dev    { background-color: #FEBD57; }
+
+@media (max-width: 800px) {
+    .top-row, .projects { flex-direction: column; }
+    .menu { display: none; }
+}
+
